@@ -14,7 +14,7 @@ module.exports = {
     matic: {
       provider: function () {
         return new HDWalletProvider(
-          "gesture rather obey video awake genuine patient base soon parrot upset lounge",
+          process.env.MATIC_MNEMONIC,
           "https://testnet2.matic.network"
         );
       },
